@@ -1,0 +1,13 @@
+{
+  "name": "Rafael Costa (fictional)",
+  "bodyweightKg": 82.1,
+  "sex": "male",
+  "strategy": "balanced",
+  "goalTotalKg": 600,
+  "barKg": 20,
+  "lifts": {
+    "squat": { "trainingMaxKg": 220, "recentBestKg": 212.5, "confidence": 4 },
+    "bench": { "trainingMaxKg": 140, "recentBestKg": 135, "confidence": 3 },
+    "deadlift": { "trainingMaxKg": 260, "recentBestKg": 250, "confidence": 3 }
+  }
+}
