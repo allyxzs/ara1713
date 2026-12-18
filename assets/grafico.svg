@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Attempt ladder per lift">
+<rect width="880" height="460" fill="#170a12"/>
+<text x="70" y="34" fill="#fdf2f8" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1713 · Powerlifting Meet Planner — attempt ladder</text>
+<text x="70" y="55" fill="#c084a8" font-family="system-ui,sans-serif" font-size="13">Maya Ribeiro (fictional) · class 69 · planned total 475 kg · DOTS 486.67</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="394.0" x2="850" y2="394.0" stroke="#3b1226" stroke-width="1"/><text x="60" y="398.0" fill="#c084a8" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="313.5" x2="850" y2="313.5" stroke="#3b1226" stroke-width="1"/><text x="60" y="317.5" fill="#c084a8" font-size="12" text-anchor="end">60</text>
+<line x1="70" y1="233.0" x2="850" y2="233.0" stroke="#3b1226" stroke-width="1"/><text x="60" y="237.0" fill="#c084a8" font-size="12" text-anchor="end">120</text>
+<line x1="70" y1="152.5" x2="850" y2="152.5" stroke="#3b1226" stroke-width="1"/><text x="60" y="156.5" fill="#c084a8" font-size="12" text-anchor="end">180</text>
+<line x1="70" y1="72.0" x2="850" y2="72.0" stroke="#3b1226" stroke-width="1"/><text x="60" y="76.0" fill="#c084a8" font-size="12" text-anchor="end">240</text>
+<rect x="112.0" y="182.7" width="52" height="211.3" rx="8" fill="#831843"/>
+<text x="138.0" y="173.7" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">157.5</text>
+<text x="138.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">opener</text>
+<rect x="174.0" y="169.3" width="52" height="224.7" rx="8" fill="#db2777"/>
+<text x="200.0" y="160.3" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">167.5</text>
+<text x="200.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">second</text>
+<rect x="236.0" y="159.2" width="52" height="234.8" rx="8" fill="#f472b6"/>
+<text x="262.0" y="150.2" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">175</text>
+<text x="262.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">third</text>
+<text x="200.0" y="438" fill="#f9a8d4" font-size="14" font-weight="bold" text-anchor="middle">Squat</text>
+<rect x="372.0" y="280.0" width="52" height="114.0" rx="8" fill="#831843"/>
+<text x="398.0" y="271.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">85</text>
+<text x="398.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">opener</text>
+<rect x="434.0" y="273.3" width="52" height="120.8" rx="8" fill="#db2777"/>
+<text x="460.0" y="264.3" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">90</text>
+<text x="460.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">second</text>
+<rect x="496.0" y="266.5" width="52" height="127.5" rx="8" fill="#f472b6"/>
+<text x="522.0" y="257.5" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">95</text>
+<text x="522.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">third</text>
+<text x="460.0" y="438" fill="#f9a8d4" font-size="14" font-weight="bold" text-anchor="middle">Bench</text>
+<rect x="632.0" y="145.8" width="52" height="248.2" rx="8" fill="#831843"/>
+<text x="658.0" y="136.8" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">185</text>
+<text x="658.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">opener</text>
+<rect x="694.0" y="129.0" width="52" height="265.0" rx="8" fill="#db2777"/>
+<text x="720.0" y="120.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">197.5</text>
+<text x="720.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">second</text>
+<rect x="756.0" y="119.0" width="52" height="275.0" rx="8" fill="#f472b6"/>
+<text x="782.0" y="110.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">205</text>
+<text x="782.0" y="416" fill="#c084a8" font-size="11" text-anchor="middle">third</text>
+<text x="720.0" y="438" fill="#f9a8d4" font-size="14" font-weight="bold" text-anchor="middle">Deadlift</text>
+</g>
+</svg>

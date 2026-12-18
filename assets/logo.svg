@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1713 Powerlifting Meet Planner logo">
+  <rect width="240" height="240" rx="48" fill="#170a12"/>
+  <rect x="18" y="112" width="204" height="10" rx="5" fill="#fbcfe8"/>
+  <g>
+    <rect x="34" y="52" width="16" height="130" rx="7" fill="#db2777"/>
+    <rect x="56" y="66" width="14" height="102" rx="7" fill="#f472b6"/>
+    <rect x="76" y="82" width="12" height="70" rx="6" fill="#f9a8d4"/>
+    <rect x="190" y="52" width="16" height="130" rx="7" fill="#db2777"/>
+    <rect x="170" y="66" width="14" height="102" rx="7" fill="#f472b6"/>
+    <rect x="152" y="82" width="12" height="70" rx="6" fill="#f9a8d4"/>
+  </g>
+  <circle cx="120" cy="117" r="17" fill="#170a12" stroke="#f472b6" stroke-width="5"/>
+  <text x="120" y="124" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#fdf2f8">3</text>
+  <text x="120" y="216" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19" font-weight="bold" fill="#f9a8d4">ARA 1713</text>
+</svg>
